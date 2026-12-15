@@ -3,7 +3,7 @@
 
 package:
   name: r-gargle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 41f3d61cc735299fdf128a9f8380cf9fdd5597ec3eb259ed067613e8854272c8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
